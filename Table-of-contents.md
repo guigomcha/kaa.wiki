@@ -33,7 +33,7 @@ Kaa y Node-Red utilizan tipos de arquitectura fundamentalmente diferentes que da
 
 El comparativo entre Kaa y Node-RED es el siguiente:
 
-	               Kaa                                 Node-RED
+                       Kaa                                 Node-RED
 Arquitectura	       SOA                                 Actor
 GUI/Dashboard	       Yes                                 Yes
 Discovery	       Embedding Endpoint	           None
