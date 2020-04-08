@@ -1,0 +1,1 @@
+A lo largo de esta presentación vamos a mostraros qué es Kaa, donde encaja con respecto a las Infraestructuras Avanzadas de Sensores y las nociones básicas sobre arquitectura y funcionamiento como para que podais realizar elmismo caso práctic que hemos realizado. 
