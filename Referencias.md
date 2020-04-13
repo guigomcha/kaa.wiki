@@ -11,3 +11,5 @@ https://kaaproject.github.io/kaa/docs/v0.10.0/Architecture-overview/
 http://nodered.org/
 
 Máster en Ingeniería de Computadores y Redes. Trabajo Fin de Máster. EVALUACIÓN DE SERVICIOS EN LA NUBE PARA EL DESARROLLO DE APLICACIONES IOT SOBRE REDES INALÁMBRICAS DE SENSORES. Autor: Edison Fabricio Chuquimarca Sarango
+
+https://docs.kaaproject.org/display/KAA/Kaa+IoT+Community+Edition+Platform+Home;jsessionid=0494829341100CABDCF1133B8C6B8CA2
