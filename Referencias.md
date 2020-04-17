@@ -17,4 +17,9 @@ https://docs.kaaproject.org/display/KAA/Kaa+IoT+Community+Edition+Platform+Home;
 Demo funcionando del kaa:
 https://repl.it/repls/ParallelIdealObjectmodel
 https://docs.kaaiot.io/KAA/docs/v1.1.0/Tutorials/iot-data-collection/
+
+Resultado 
 https://docs.kaaiot.io/KAA/docs/v1.1.0/Tutorials/getting-started-kaa-cloud/
+
+
+[{"id":"30eec6d4.bc3e8a","type":"debug","z":"a8e8eedd.93dd3","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"false","x":530,"y":140,"wires":[]}]
