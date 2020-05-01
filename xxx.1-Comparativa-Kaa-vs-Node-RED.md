@@ -12,4 +12,3 @@ Protocolos de comunicación|HTTP, CoAP, MQTT, WebSockets, TCP  | MQTT, WebSocket
 Perfil y Agrupación  | Yes                                | No
 
 
-**TODO: Falta sacarle información a la tabla. ¿que significa todo esto? ¿algo relevate?**
